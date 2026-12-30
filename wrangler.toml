@@ -1,0 +1,11 @@
+# Preview Worker. The old Worker "aquariumshop-preview" is a different one and must not be overwritten.
+name = "aquariumshop-preview-v2"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[assets]
+directory = "./public"
+
+[observability]
+enabled = true

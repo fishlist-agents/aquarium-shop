@@ -1,0 +1,12 @@
+{
+  "name": "aquariumshop-preview-v2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs 8791",
+    "refresh": "node scripts/refresh-data.mjs",
+    "check": "node scripts/check.mjs && node scripts/check-build.mjs",
+    "check:live": "node scripts/check-live.mjs",
+    "deploy": "npm run check && npx wrangler deploy"
+  }
+}

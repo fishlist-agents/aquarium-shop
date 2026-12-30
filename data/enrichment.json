@@ -1,0 +1,2781 @@
+{
+"products": {
+"acrylic-tank-with-top-light": {
+"length": [
+"Up to 30 cm",
+"31–45 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Betta tank & bowl"
+],
+"includes": [
+"Light"
+],
+"sizes": [
+"12×8×10 cm · ~1 L",
+"20×10×12 cm · ~2.4 L",
+"30×12×15 cm · ~5.4 L",
+"40×12×15 cm · ~7.2 L"
+]
+},
+"alternanthera-bettzickiana-red-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"alternanthera-lilacina-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"alternanthera-reineckii-mini-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"alternanthera-reineckii-variegated-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"alternanthera-reineckii-variegated-wabikusa-live-aquarium-plant": {
+"placement": "Emersed / Wabi-Kusa"
+},
+"alternanthera-rosaefolia-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"alternanthera-sessilis-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"ammannia-nesaea-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"ammannia-pedicellata-golden-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"ammannia-senegalensis-vibrant-red-aquatic-plant-midground-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"anubias-angustifolia-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"anubias-coffeefolia-hardy-aquarium-plant-low-light-easy-care-vibrant-green": {
+"placement": "Midground",
+"care": "Easy"
+},
+"anubias-congensis-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"anubias-mini-glabra-live-aquarium-plant-easy-low-light-aquatic-foliage": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"anubias-mini-golden-nana-live-aquarium-epiphyte-plant": {
+"placement": "Epiphyte"
+},
+"anubias-nana-bonsai-tree-live-aquarium-plant-easy-care-midground-freshwater": {
+"placement": "Midground",
+"care": "Easy"
+},
+"anubias-nana-coin-live-aquarium-plant-easy-care-freshwater-aquatic-decor": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"anubias-nana-golden-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"anubias-nana-live-aquarium-plant-on-coconut-husk-easy-care": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"anubias-nana-petite-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"anubias-nana-variegated-tc-live-aquarium-epiphyte-plant": {
+"placement": "Epiphyte"
+},
+"anubias-pangolin-live-aquarium-plant-easy-care-foreground-non-co2": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"anubias-petite-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"anubias-pinto-rare-live-aquarium-plant-stunning-white-green-foliage": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"aponogeton-boivinianus-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"aponogeton-longiplumulosus-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"aponogeton-madagascariensis-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"aponogeton-ulvaceus-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"aponogeton-undulatus-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"aquabloom-kit": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Starter kit"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"30×18×24 cm · ~13 L"
+]
+},
+"aquahaven-kit": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"Starter kit"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"44×24×29 cm · ~31 L"
+]
+},
+"aquatic-pennywort-live-plant-easy-care-midground-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"azolla-caroliniana-packet-live-floating-aquarium-plant": {
+"placement": "Floating"
+},
+"bacopa-caroliniana-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"bacopa-monnieri-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"bacopa-myriophylloides-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"bacopa-salzmannii-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"barclaya-longifolia-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"beautiful-live-aquarium-moss-on-ceramic-3-hole-easy-aquatic-plant": {
+"placement": "Moss",
+"care": "Easy"
+},
+"blyxa-aubertii-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"blyxa-japonica-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"bucep-black-brownie-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"bucephalandra-brownie-ghost-aquarium-plant-easy-care-vibrant-low-light-aquatic-plant": {
+"placement": "Foreground",
+"care": "Easy"
+},
+"bucephalandra-brownie-ghost-aquarium-plant-easy-low-light-aquatic-foliage": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"bucephalandra-neo-easy-low-light-aquatic-foreground-plant-no-co2-needed": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"bucephalandra-sp-lagoon-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"bucephalandra-species-dark-achilles-live-aquarium-epiphyte-plant": {
+"placement": "Epiphyte"
+},
+"bucephalandra-species-wavy-green-live-aquarium-epiphyte-plant": {
+"placement": "Epiphyte"
+},
+"bucephalandra-wavy-green-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"cabomba-caroliniana-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"cabomba-furcata-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cabomba-piauhyensis-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"cap-bucephalandra-deli": {
+"placement": "Epiphyte"
+},
+"cap-cabomba-aquatica": {
+"placement": "Background"
+},
+"cap-chlorophytum-bichetii": {
+"placement": "Emersed / Wabi-Kusa"
+},
+"cap-dracaena-sanderiana": {
+"placement": "Background"
+},
+"cap-echinodorus-radicans": {
+"placement": "Midground"
+},
+"cap-flame-moss-tie-on-mesh": {
+"placement": "Moss"
+},
+"cap-hygrophila-pinnatifida": {
+"placement": "Midground"
+},
+"cap-hygrophila-pinnatifida-rocks": {
+"placement": "Midground"
+},
+"cap-java-fern-lava-rock": {
+"placement": "Epiphyte"
+},
+"cap-java-fern-windelov-lava-rocks": {
+"placement": "Epiphyte"
+},
+"cap-ludwigia-inclinata": {
+"placement": "Background"
+},
+"cap-ludwigia-super-red": {
+"placement": "Background"
+},
+"cap-micranthemum-micranthemoides": {
+"placement": "Carpet / Foreground"
+},
+"cap-microsorium-pteropus-mesh": {
+"placement": "Epiphyte"
+},
+"cap-moss-on-coconut-husk": {
+"placement": "Moss"
+},
+"cap-moss-on-turtle": {
+"placement": "Moss"
+},
+"cap-mosses-1-branch": {
+"placement": "Moss"
+},
+"cap-pogostemon-stellatus-octopus": {
+"placement": "Background"
+},
+"cap-rotala-orange-juice": {
+"placement": "Background"
+},
+"cap-rotala-wallichii": {
+"placement": "Background"
+},
+"cap-staurogyne-repens-wabikusa": {
+"placement": "Emersed / Wabi-Kusa"
+},
+"cap-weeping-moss-pagoda-designed": {
+"placement": "Moss"
+},
+"ceratophyllum-demersum-hornworth-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"ceratopteris-siliquosa-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"ceratopteris-thalictroides-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"cladophora-aegagropila-moss-ball-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"compact-anubias-nana-japan-live-aquarium-plant-easy-care-low-light": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"compact-staurogyne-repens-live-aquarium-plant-hardy-green-foreground-aquatic-decor": {
+"placement": "Carpet / Foreground",
+"care": "Easy"
+},
+"crinum-aquatica-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"crinum-calamistratum-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"cryptocoryne-aponogetifolia-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-balansae-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-beckettii-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-ciliata-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-lingua-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-parva-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-petchii-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-pontederifolia-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-usteriana-green-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-walkeri-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-wendtii-green-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cryptocoryne-wendtii-tropica-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cuphea-anagalloidea-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"cyperus-helferi-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"duckweeds-per-cup-live-floating-aquarium-plant": {
+"placement": "Floating"
+},
+"dwarf-anubias-mini-golden-nana-live-aquarium-plant-easy-low-light": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"easy-care-freshwater-aquatic-plant-sagittaria-sabulata-live-aquarium-foreground-midground-plant": {
+"placement": "Foreground",
+"care": "Easy"
+},
+"easy-care-monte-carlo-wabikusa-foreground-live-aquarium-plant": {
+"placement": "Carpet / Foreground",
+"care": "Easy"
+},
+"echinodorus-amazonicus-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-barthii-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-bleheri-amazon-sword-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-cordifolius-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-horemanii-red-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-iguazu-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"echinodorus-klenier-bar-live-aquatic-plant-for-vibrant-freshwater-aquariums": {
+"placement": "Background",
+"care": "Easy"
+},
+"echinodorus-latifolius-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-osiris-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"echinodorus-ozelot-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-ozelot-red-wabikusa-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-parivflorus-tropica-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-quadricostatus-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"echinodorus-red-devil-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-red-diamond-live-aquarium-epiphyte-plant": {
+"placement": "Epiphyte"
+},
+"echinodorus-red-flame-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"echinodorus-tenellus-aquatic-carpet-grass-fast-growing-foreground-aquarium-plant": {
+"placement": "Carpet / Foreground",
+"care": "Easy"
+},
+"echinodorus-uruguayensis-live-aquarium-background-plant": {
+"placement": "Background"
+},
+"eichhornia-crassipes-water-hyacinth-live-floating-aquarium-plant": {
+"placement": "Floating"
+},
+"elatine-triandra-app-plant-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"elatine-triandra-tc-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"elegant-dwarf-umbrella-sedge-aquatic-plant-for-vibrant-aquarium-pond-decor": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"eleocharis-acicularis-wabikusa-lush-green-aquatic-carpet-plant-for-aquariums": {
+"placement": "Carpet / Foreground"
+},
+"eleocharis-montevidensis-easy-care-aquatic-plant-for-stunning-aquarium-midgrounds": {
+"placement": "Midground",
+"care": "Easy"
+},
+"eo-180mm-plastic-tank": {
+"length": [
+"Up to 30 cm",
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+],
+"sizes": [
+"18×11×9.5 cm · ~1.9 L",
+"25×14.5×13.5 cm · ~4.9 L",
+"30×19×18 cm · ~10 L",
+"37×22×26 cm · ~21 L",
+"45×30×34 cm · ~46 L",
+"61.5×32×33.5 cm · 58 L"
+]
+},
+"eo-ans-aquacube-elate-b25-tank-filter-light": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"25×25×30 cm · ~19 L"
+]
+},
+"eo-ans-aquacube-elate-b30-tank-filter-light": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"30×30×35 cm · ~32 L"
+]
+},
+"eo-ans-aquacube-elate-b60-tank-filter-light": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"60×30×36 cm · ~65 L"
+]
+},
+"eo-ans-aquacurve-tank-various-size-below-59cm": {
+"length": [
+"Up to 30 cm",
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"18×13×15 cm · ~3.5 L",
+"20×20×25 cm · ~10 L",
+"22×15×17 cm · ~5.6 L",
+"25×25×30 cm · ~19 L",
+"26×17×19 cm · ~8.4 L",
+"30×17×20 cm · ~10 L",
+"30×15×20 cm · ~9 L",
+"30×19×21 cm · ~12 L",
+"30×30×35 cm · ~32 L",
+"35×17×22 cm · ~13 L",
+"35×21×23 cm · ~17 L",
+"40×19×24 cm · ~18 L",
+"40×25×26 cm · ~26 L",
+"45×21×26 cm · ~25 L",
+"45×29×30 cm · ~39 L",
+"50×33×34 cm · ~56 L",
+"60×23×28 cm · ~39 L"
+]
+},
+"eo-ans-aquapod-n6-tank60x30x36cm-w-optimax-pump": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"Tank only"
+],
+"includes": [
+"Filter"
+],
+"sizes": [
+"60×30×36 cm · ~65 L"
+]
+},
+"eo-ans-aquapod-n9-tank90x45x45cm-w-optimax-pump": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank only"
+],
+"includes": [
+"Filter"
+],
+"sizes": [
+"90×45×45 cm · ~182 L"
+]
+},
+"eo-ans-betta-competition-display-tank": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Betta tank & bowl"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"13×12×19 cm · ~3 L"
+]
+},
+"eo-ans-family-tank-30-40-black": {
+"length": [
+"Up to 30 cm",
+"31–45 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"31×18×24 cm · ~13 L",
+"40.5×26×31.5 cm · ~33 L"
+]
+},
+"eo-ans-family-tank-30-40-tank-only-black": {
+"length": [
+"Up to 30 cm",
+"31–45 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+],
+"sizes": [
+"31×18×24 cm · ~13 L",
+"40.5×26×31.5 cm · ~33 L"
+]
+},
+"eo-ans-glassedge": {
+"length": [
+"Up to 30 cm",
+"31–45 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+],
+"sizes": [
+"10×10×15 cm · ~1.5 L",
+"15×10×20 cm · ~3 L",
+"20×20×20 cm · ~8 L",
+"20×10×20 cm · ~4 L",
+"20×20×25 cm · ~10 L",
+"20×20×35 cm · ~14 L",
+"25×25×25 cm · ~16 L",
+"30×15×20 cm · ~9 L",
+"30×30×50 cm · ~45 L",
+"45×27×20 cm · ~24 L"
+]
+},
+"eo-ans-mastertank-flow-100-aquarium-tank": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Cabinet"
+],
+"sizes": [
+"100×50×50 cm · 250 L"
+]
+},
+"eo-ans-mastertank-flow-120-aquarium-tank": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Cabinet"
+],
+"sizes": [
+"120×50×50 cm · 300 L"
+]
+},
+"eo-ans-mastertank-flow-60-aquarium-tank": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Cabinet"
+],
+"sizes": [
+"60×50×50 cm · 150 L"
+]
+},
+"eo-ans-mastertank-flow-80-aquarium-tank": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Cabinet"
+],
+"sizes": [
+"80×50×50 cm · 200 L"
+]
+},
+"eo-ans-mastertank-grand-1000-aquarium-tank": {
+"length": [
+"91–120 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-mastertank-grand-1200-aquarium-tank": {
+"length": [
+"91–120 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-mastertank-grand-1500-aquarium-tank": {
+"length": [
+"Over 120 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-mastertank-grand-800-aquarium-tank": {
+"length": [
+"61–90 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-mastertank-legacy-100-aquarium-tank": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Cabinet"
+],
+"sizes": [
+"100×50×50 cm · ~250 L"
+]
+},
+"eo-ans-mastertank-legacy-120-aquarium-tank": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Cabinet"
+],
+"sizes": [
+"120×50×50 cm · ~300 L"
+]
+},
+"eo-ans-mastertank-legacy-80-aquarium-tank": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Cabinet"
+],
+"sizes": [
+"80×50×50 cm · ~200 L"
+]
+},
+"eo-ans-mastertank-prestige-60-aquarium-tank": {
+"length": [
+"46–60 cm"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Cabinet"
+]
+},
+"eo-ans-mastertank-prestige-80-aquarium-tank": {
+"length": [
+"61–90 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-mastertank-river-1000-aquarium-tank": {
+"length": [
+"91–120 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-mastertank-river-800-aquarium-tank": {
+"length": [
+"61–90 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-mastertank-style-40-aquarium-tank": {
+"length": [
+"31–45 cm"
+],
+"type": [
+"Tank + cabinet"
+]
+},
+"eo-ans-opticube-high-clarity-aquarium-tank": {
+"length": [
+"46–60 cm",
+"61–90 cm",
+"91–120 cm",
+"Over 120 cm"
+],
+"volume": [
+"30–59 L",
+"60–99 L",
+"100–199 L",
+"200 L+"
+],
+"type": [
+"Tank only"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"60×30×18 cm · ~32 L",
+"60×30×24 cm · ~43 L",
+"60×23×28 cm · ~39 L",
+"60×45×30 cm · ~81 L",
+"60×30×36 cm · ~65 L",
+"60×45×45 cm · ~122 L",
+"60×30×45 cm · ~81 L",
+"90×45×30 cm · ~122 L",
+"90×30×30 cm · ~81 L",
+"90×45×45 cm · ~182 L",
+"90×60×60 cm · ~324 L",
+"90×45×60 cm · ~243 L",
+"120×30×30 cm · ~108 L",
+"120×45×45 cm · ~243 L",
+"120×50×50 cm · ~300 L",
+"120×45×60 cm · ~324 L",
+"120×60×60 cm · ~432 L",
+"150×45×45 cm · ~304 L",
+"150×50×50 cm · ~375 L",
+"150×60×60 cm · ~540 L",
+"180×60×60 cm · ~648 L"
+]
+},
+"eo-ans-opticube-high-clarity-aquarium-tank-below-59cm-w-lid": {
+"length": [
+"Up to 30 cm",
+"31–45 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L",
+"60–99 L"
+],
+"type": [
+"Tank only"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"20×20×20 cm · ~8 L",
+"20×20×25 cm · ~10 L",
+"25×25×25 cm · ~16 L",
+"25×25×30 cm · ~19 L",
+"30×15×20 cm · ~9 L",
+"30×18×24 cm · ~13 L",
+"30×30×30 cm · ~27 L",
+"30×30×35 cm · ~32 L",
+"30×30×45 cm · ~40 L",
+"35×17×22 cm · ~13 L",
+"35×35×35 cm · ~43 L",
+"36×22×26 cm · ~21 L",
+"40×19×24 cm · ~18 L",
+"40×40×40 cm · ~64 L",
+"45×21×26 cm · ~25 L",
+"45×27×30 cm · ~36 L",
+"45×30×30 cm · ~40 L",
+"45×45×45 cm · ~91 L",
+"45×30×45 cm · ~61 L"
+]
+},
+"eo-ans-opticube-tank-classic-cabinet": {
+"length": [
+"46–60 cm",
+"61–90 cm",
+"91–120 cm"
+],
+"volume": [
+"60–99 L",
+"100–199 L",
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Cabinet"
+],
+"sizes": [
+"60×30×36 cm · ~65 L",
+"60×30×45 cm · ~81 L",
+"60×45×45 cm · ~122 L",
+"90×45×45 cm · ~182 L",
+"120×45×45 cm · ~243 L"
+]
+},
+"eo-ans-opticube-tank-classic-cabinet-black-copy": {
+"length": [
+"46–60 cm",
+"61–90 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"Tank + stand"
+],
+"sizes": [
+"60×30×36 cm · ~65 L"
+]
+},
+"eo-ans-paluscape": {
+"length": [
+"Up to 30 cm",
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L",
+"60–99 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"sizes": [
+"25×25×30 cm · ~19 L",
+"30×30×30 cm · ~27 L",
+"45×27×30 cm · ~36 L",
+"60×30×36 cm · ~65 L"
+]
+},
+"eo-ans-plastic-fish-bowl-various-size": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Betta tank & bowl"
+],
+"sizes": [
+"Ø18 × 16.2 cm · ~4.1 L",
+"Ø21 × 17.3 cm · ~6 L",
+"Ø30.5 × 23.4 cm · ~17 L"
+]
+},
+"eo-ans-terracube-various-size": {
+"length": [
+"Up to 30 cm",
+"31–45 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"15×15×30 cm · ~6.8 L",
+"20×20×8 cm · ~3.2 L",
+"20×20×20 cm · ~8 L",
+"20×20×30 cm · ~12 L",
+"20×20×35 cm · ~14 L",
+"25×25×10 cm · ~6.2 L",
+"25×25×35 cm · ~22 L",
+"30×18×12 cm · ~6.5 L",
+"30×30×30 cm · ~27 L",
+"30×30×45 cm · ~40 L",
+"36×22×26 cm · ~21 L"
+]
+},
+"eo-ans-turtle-tank": {
+"length": [
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+]
+},
+"eo-anubias-a-200-tank-set": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"26.4×21.4×38.2 cm · ~22 L"
+]
+},
+"eo-anubias-a-398-tank-set": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"51.5×22.1×33 cm · 37 L"
+]
+},
+"eo-anubias-al-tank-set": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"36×32×57.5 cm · ~58 L"
+]
+},
+"eo-anubias-as-tank-set": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light",
+"Lid"
+],
+"sizes": [
+"36×34.5×57.5 cm · ~58 L"
+]
+},
+"eo-anubias-s-2535-tank-set-freshwater": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"25×25×35 cm · ~22 L"
+]
+},
+"eo-anubias-s-2535s-tank-set-saltwater": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter"
+],
+"sizes": [
+"25×25×35 cm · ~22 L"
+]
+},
+"eo-anubias-s-35-tank-set": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"22×17×34.5 cm · ~13 L"
+]
+},
+"eo-anubias-s-38-tank-set": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light",
+"Lid"
+],
+"sizes": [
+"40×26.8×26.8 cm · 28 L"
+]
+},
+"eo-bioloark-bio-bottle-terrarium-qd-172-qd-205": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Light",
+"Lid"
+],
+"sizes": [
+"Ø17.5 × 23 cm · ~5.5 L",
+"Ø21.7 × 26 cm · ~9.6 L"
+]
+},
+"eo-bioloark-dew-glass-cup-micro-terrarium-my-series": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"Ø12 × 12 cm · 1 L",
+"Ø12 × 17.5 cm · 1.8 L",
+"Ø15 × 16 cm · 2 L",
+"Ø15 × 23.5 cm · 4 L",
+"Ø18 × 20 cm · 4.5 L",
+"Ø18 × 27 cm · 6.5 L"
+]
+},
+"eo-bioloark-gp-175-205-210": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"Ø17.5 × 23 cm · ~5.5 L",
+"Ø21.7 × 21.5 cm · ~7.9 L",
+"Ø21.7 × 26.2 cm · ~9.7 L"
+]
+},
+"eo-bioloark-mh-80-100-120-black-white": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"sizes": [
+"Ø8.8 × 16 cm · ~1 L",
+"Ø10.8 × 21 cm · ~1.9 L",
+"Ø12.8 × 23.5 cm · ~3 L"
+]
+},
+"eo-bioloark-mini-bubble-cup-series-one-three-cup": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"Ø15.5 × 11.5 cm · ~2.2 L"
+]
+},
+"eo-bioloark-mq-150-175-black-white": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"sizes": [
+"Ø15.7 × 23 cm · ~4.5 L",
+"Ø18.4 × 26 cm · ~6.9 L"
+]
+},
+"eo-biorb-air-60-grey-terraium": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Light",
+"Lid"
+],
+"sizes": [
+"Ø51.2 × 57.8 cm · 60 L"
+]
+},
+"eo-biorb-flow-15-mcr-tank": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"30×20.8×31.5 cm · 15 L"
+]
+},
+"eo-biorb-flow-mcr-30l": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"38×26×39 cm · 30 L"
+]
+},
+"eo-biorb-life-15-mcr-tank": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"29×19.3×40.7 cm · 15 L"
+]
+},
+"eo-biorb-life-30-mcr-tank": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"40×23.5×42 cm · 30 L"
+]
+},
+"eo-biorb-life-45-mcr-tank": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"37.5×25.5×56 cm · 45 L"
+]
+},
+"eo-cade-reef-s2-1500-black-white-150x70x60cm": {
+"length": [
+"Over 120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+],
+"sizes": [
+"150×70×60 cm · 540 L"
+]
+},
+"eo-cade-reef-s2-500-black-white-60x70x60cm": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+],
+"sizes": [
+"50×56×50 cm · 115 L"
+]
+},
+"eo-cade-reef-s2-900-black-white": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+],
+"sizes": [
+"90×70×60 cm · 324 L"
+]
+},
+"eo-cade-reef-s2-f-600-black-white-60x70x35cm": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+],
+"sizes": [
+"60×70×35 cm · 126 L"
+]
+},
+"eo-cade-reef-s2-m-mini-black-grey-45x45x38-5cm": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter"
+],
+"sizes": [
+"45×45×38.5 cm · 77 L"
+]
+},
+"eo-cade-reef-s2-p-1200-black-white-120x70x60cm": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+],
+"sizes": [
+"120×70×60 cm · 504 L"
+]
+},
+"eo-cade-reef-s2-p-1800-black-white-180x80x60cm": {
+"length": [
+"Over 120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+],
+"sizes": [
+"180×80×60 cm · 864 L"
+]
+},
+"eo-cade-reef-s3-peninsula-1500-black-white": {
+"length": [
+"Over 120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+],
+"sizes": [
+"150×75×61 cm · 675 L"
+]
+},
+"eo-cade-reef-x": {
+"length": [
+"46–60 cm",
+"61–90 cm"
+],
+"volume": [
+"30–59 L",
+"60–99 L"
+],
+"type": [
+"Tank only"
+],
+"sizes": [
+"56×50×25 cm · 70 L",
+"56×40×25 cm · 56 L",
+"70×50×25 cm · ~88 L",
+"70×40×25 cm · ~70 L"
+]
+},
+"eo-copy-of-ans-glassedge-small-sizes": {
+"length": [
+"46–60 cm",
+"61–90 cm"
+],
+"volume": [
+"60–99 L",
+"100–199 L"
+],
+"type": [
+"Tank only"
+],
+"sizes": [
+"60×30×36 cm · ~65 L",
+"60×30×45 cm · ~81 L",
+"60×45×45 cm · ~122 L",
+"90×30×30 cm · ~81 L",
+"90×45×45 cm · ~182 L"
+]
+},
+"eo-copy-of-biorb-cube-30-mcr-test": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"30–59 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"32×32×34.5 cm · 30 L"
+]
+},
+"eo-copy-of-biorb-cube-30-mcr-test-1": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"40×40×43.3 cm · 60 L"
+]
+},
+"eo-copy-of-oase-scaperline-175-crystal-tank-and-grey-cabinet": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Lid",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"80×40×55 cm · 160 L"
+]
+},
+"eo-iaqua-s5-120-black-white": {
+"length": [
+"91–120 cm"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Sump",
+"Lid",
+"Cabinet"
+]
+},
+"eo-jeneca-fish-hatchery-fh-d-aquarium-breeding-isolation-box-fry-hatchery-baby-fish-shrimp-tank-divider": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Breeding box"
+],
+"sizes": [
+"9.5×6.2×13 cm · ~0.8 L"
+]
+},
+"eo-juwel-lido-120-black-tank-61x41x58cm": {
+"length": [
+"46–60 cm",
+"61–90 cm"
+],
+"volume": [
+"100–199 L",
+"200 L+"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light",
+"Lid",
+"Heater"
+],
+"sizes": [
+"61×41×58 cm · 120 L",
+"71×51×65 cm · 200 L"
+]
+},
+"eo-juwel-primo-110-tank-set-black": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Lid",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"81×36×45 cm · 110 L"
+]
+},
+"eo-juwel-primo-70-litre-aquarium-black": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Lid",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"61×31×44 cm · 70 L"
+]
+},
+"eo-juwel-rio-125-litre-aquarium": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"81×36×50 cm · 125 L"
+]
+},
+"eo-juwel-rio-180-litre-aquarium": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"101×41×50 cm · 180 L"
+]
+},
+"eo-juwel-rio-240-litre-aquarium": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"121×41×55 cm · 240 L"
+]
+},
+"eo-juwel-rio-300-litre-aquarium": {
+"length": [
+"91–120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"121×51×66 cm · 300 L"
+]
+},
+"eo-juwel-rio-400-litre-aquarium": {
+"length": [
+"Over 120 cm"
+],
+"volume": [
+"200 L+"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"151×51×66 cm · 400 L"
+]
+},
+"eo-juwel-rio-aquarium-tanks-set": {
+"length": [
+"61–90 cm",
+"91–120 cm",
+"Over 120 cm"
+],
+"volume": [
+"100–199 L",
+"200 L+"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light",
+"Heater"
+],
+"sizes": [
+"81×36×50 cm · 125 L",
+"101×41×50 cm · 180 L",
+"121×41×55 cm · 240 L",
+"121×51×66 cm · 300 L",
+"151×51×66 cm · 400 L"
+]
+},
+"eo-nf-breeder-box-sl-02-03-square-round": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Breeding box"
+],
+"sizes": [
+"11.5×8.7×10 cm · ~1 L",
+"13×8.8×10 cm · ~1.1 L"
+]
+},
+"eo-nf-curve-tank-various-size": {
+"length": [
+"Up to 30 cm",
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+],
+"sizes": [
+"16×12×17 cm · ~3.3 L",
+"18×13×15 cm · ~3.5 L",
+"20×20×25 cm · ~10 L",
+"22×15×17 cm · ~5.6 L",
+"25×17×19 cm · ~8.1 L",
+"25×25×30 cm · ~19 L",
+"30×15×20 cm · ~9 L",
+"30×19×21 cm · ~12 L",
+"30×30×35 cm · ~32 L",
+"35×17×22 cm · ~13 L",
+"35×20×23 cm · ~16 L",
+"40×19×24 cm · ~18 L",
+"40×23×25 cm · ~23 L",
+"45×21×26 cm · ~25 L",
+"45×28×30 cm · ~38 L",
+"50×33×34 cm · ~56 L",
+"60×23×28 cm · ~39 L"
+]
+},
+"eo-oase-styleline-125-black-set": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Lid",
+"Heater",
+"Cabinet"
+],
+"sizes": [
+"70×36×50 cm · 115 L"
+]
+},
+"eo-owa-glass-cylinder-various-size": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"sizes": [
+"Ø8.5 × 20 cm · ~1.1 L",
+"Ø10 × 20 cm · ~1.6 L",
+"Ø15 × 25 cm · ~4.4 L"
+]
+},
+"eo-sunsun-atf-200-black-white-aquarium-auto-top-off-system-smart-water-level-controller-with-sensor-pump": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"22.4×20.4×34.2 cm · 10 L"
+]
+},
+"eo-sunsun-hrg-600-aquarium-black": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"Tank + cabinet"
+],
+"includes": [
+"Filter",
+"Light",
+"Cabinet"
+],
+"sizes": [
+"60×30×54 cm · 72 L"
+]
+},
+"eo-sunsun-hrg-600-aquarium-tankblack": {
+"length": [
+"46–60 cm"
+],
+"volume": [
+"60–99 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"60×30×54 cm · 72 L"
+]
+},
+"eo-sunsun-hrg-800-aquarium-black-1": {
+"length": [
+"61–90 cm"
+],
+"volume": [
+"100–199 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"80.6×30×63.5 cm · 152 L"
+]
+},
+"eo-sunsun-lea-380-480a-black-ultra-clear-desktop-aquarium-tank-with-built-in-filter-led-light": {
+"length": [
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"38×26.9×31.3 cm · 22 L",
+"48×28.9×31.3 cm · 28 L"
+]
+},
+"eo-sunsun-lea-380-480a-white-ultra-clear-desktop-aquarium-tank-with-built-in-filter-led-light": {
+"length": [
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"38×26.9×31.3 cm · 22 L",
+"48×28.9×31.3 cm · 28 L"
+]
+},
+"eo-terra-sd-200-terrarium-bowl": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Light",
+"Lid"
+],
+"sizes": [
+"Ø17.5 × 26.05 cm · 3.7 L",
+"Ø20 × 30.3 cm · 5.3 L"
+]
+},
+"eo-terra-zd-200-terrarium-bowl": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"includes": [
+"Light",
+"Lid"
+],
+"sizes": [
+"Ø15 × 29.5 cm · 4.5 L",
+"Ø20 × 34.3 cm · 9.4 L"
+]
+},
+"eo-up-aqua-ca-et-003-nano-tank-with-light-usb-black-white": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"18.3×17.3×17 cm · ~5.4 L"
+]
+},
+"eo-up-aqua-tk-ao-mb-20-nano-tank-black-white": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter"
+],
+"sizes": [
+"20×15×20 cm · ~6 L"
+]
+},
+"eo-up-aqua-tk-sf-st-b-tank-set-36-45cm": {
+"length": [
+"31–45 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"All-in-one"
+],
+"includes": [
+"Filter"
+],
+"sizes": [
+"36×17×15 cm · ~9.2 L",
+"45×17×15 cm · ~12 L"
+]
+},
+"eo-up-d-016-betta-box-1pcs": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Betta tank & bowl"
+],
+"includes": [
+"Lid"
+],
+"sizes": [
+"19×11×12 cm · ~2.5 L"
+]
+},
+"eo-up-tk-sa-20g-semi-aquascape-tank": {
+"length": [
+"Up to 30 cm",
+"31–45 cm",
+"46–60 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L",
+"60–99 L"
+],
+"type": [
+"Terrarium & paludarium"
+],
+"sizes": [
+"25×21×23 cm · ~12 L",
+"30×24×25 cm · ~18 L",
+"45×30×30 cm · ~40 L",
+"60×35×36 cm · ~76 L"
+]
+},
+"eo-veny-bbt2s-betta-bow-tank-kit": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Betta tank & bowl"
+],
+"sizes": [
+"10×10×15 cm · ~1.5 L"
+]
+},
+"eo-veny-bbt4s-triple-betta-tank": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Betta tank & bowl"
+],
+"includes": [
+"Light"
+],
+"sizes": [
+"29×10.5×17 cm · ~2.5 L"
+]
+},
+"eriocaulon-blood-vomit-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"eriocaulon-cinereum-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"eriocaulon-polaris-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"eriocaulon-sp-vietnam-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"essential-kit": {
+"length": [
+"Up to 30 cm"
+],
+"volume": [
+"Under 30 L"
+],
+"type": [
+"Starter kit"
+],
+"includes": [
+"Filter",
+"Light"
+],
+"sizes": [
+"30×30×30 cm · ~27 L"
+]
+},
+"eustralis-stellata-wabikusa-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"exquisite-needle-leaf-fern-live-aquarium-plant-easy-care-aquatic-decor": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"floating-christmas-moss-live-floating-aquarium-plant": {
+"placement": "Floating"
+},
+"giant-willow-moss-packet-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"glass-tank": {
+"length": [
+"Up to 30 cm",
+"31–45 cm"
+],
+"volume": [
+"Under 30 L",
+"30–59 L"
+],
+"type": [
+"Tank only"
+],
+"sizes": [
+"16×16×26 cm · ~6.7 L",
+"20×10×20 cm · ~4 L",
+"20×10×28 cm · ~5.6 L",
+"22×22×32 cm · ~16 L",
+"25×25×35 cm · ~22 L",
+"30×30×45 cm · ~40 L",
+"35×35×45 cm · ~55 L"
+]
+},
+"guppy-grass-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"hardy-anubias-barteri-angustifolia-live-aquarium-plant-on-lava-rock": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"hardy-anubias-hastifolia-live-aquarium-plant-easy-care-lush-green-foliage": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"hardy-anubias-lanceolata-live-aquatic-plant-for-freshwater-aquariums-terrariums": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"hardy-java-fern-live-aquatic-plant-for-aquarium-background-midground-easy-care": {
+"placement": "Background",
+"care": "Easy"
+},
+"hardy-java-fern-on-mini-wood-rock-easy-aquarium-plant-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"hemigraphis-repanda-vibrant-purple-waffle-aquatic-plant-for-aquariums-terrariums": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"hottonia-palustris-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"hydrocotyle-leucocephala-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"hydrocotyle-tripartita-in-a-plate-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"hydrocotyle-tripartita-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"hygrophila-chai-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"hygrophila-chai-tissue-cup-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"hygrophila-difformis-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"hygrophila-pinnatifida-wabikusa-vibrant-aquatic-plant-for-stunning-aquascapes": {
+"placement": "Emersed / Wabi-Kusa"
+},
+"hygrophila-sp-araguaia-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"hyptis-laciniata-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"java-fern-microsorium-pteropus-live-aquatic-plant-tied-on-rock-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"java-moss-vesicularis-dubyana-packet-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"juncus-repens-live-aquatic-plant-easy-care-versatile-red-green-aquascape-grass": {
+"placement": "Background",
+"care": "Easy"
+},
+"lilaeopsis-brasiliensis-dwarf-micro-sword-aquarium-plant-carpet-foreground": {
+"placement": "Carpet / Foreground",
+"care": "Easy"
+},
+"limnobium-laevigatum-frogbit-live-floating-aquarium-plant": {
+"placement": "Floating"
+},
+"limnophila-sessiliflora-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"lindernia-rotundifolia-variegated-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"littorella-uniflora-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"live-bolbitis-heteroclita-aquatic-fern-easy-low-light-freshwater-aquarium-plant": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"live-christmas-moss-on-natural-rocks-easy-care-aquarium-plant-decor": {
+"placement": "Moss",
+"care": "Easy"
+},
+"live-glossostigma-elatinoides-aquarium-plant-plate-for-lush-foreground-carpet": {
+"placement": "Carpet / Foreground",
+"care": "CO2 Required"
+},
+"live-nymphoides-indica-water-snowflake-aquatic-plant-for-aquarium-pond": {
+"placement": "Floating"
+},
+"live-weeping-moss-aquatic-plant-on-mesh-for-freshwater-aquarium-decor": {
+"placement": "Moss",
+"care": "Easy"
+},
+"lobelia-cardinalis-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"ludwigia-glandulosa-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"ludwigia-inclina-cuba-aquascape-plant-easy-vibrant-red-coppery-aquarium-stem": {
+"placement": "Background",
+"care": "Easy"
+},
+"lush-anubias-golden-nana-aquarium-plant-potted-easy-care-low-light-aquatic": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"lush-cardamine-lyrata-aquarium-plant-easy-care-oxygenating-live-aquatic-foliage": {
+"placement": "Midground",
+"care": "Easy"
+},
+"lush-dwarf-baby-tears-live-aquarium-plant-hemianthus-callitrichoides-carpet": {
+"placement": "Carpet / Foreground",
+"care": "CO2 Required"
+},
+"lush-dwarf-hairgrass-wabikusa-live-aquatic-plant-easy-aquarium-foreground-carpet": {
+"placement": "Foreground",
+"care": "Easy"
+},
+"lush-green-eleocharis-acicularis-mini-hair-grass-aquarium-plant-pot": {
+"placement": "Carpet / Foreground"
+},
+"lush-microsorium-pteropus-windelov-java-fern-easy-care-aquarium-live-plant": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"lush-mixed-wabi-kusa-aquatic-plant-ball-for-stunning-aquascapes": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"lush-vibrant-micranthemum-monte-carlo-live-aquarium-plant-dense-carpet-foreground": {
+"placement": "Foreground",
+"care": "Easy"
+},
+"lush-wavy-green-bucephalandra-live-aquarium-plant-easy-care-low-light": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"marsilea-crenata-live-aquarium-plant-easy-carpet-foreground-for-freshwater-tanks": {
+"placement": "Carpet / Foreground",
+"care": "Easy"
+},
+"microsorium-narrow-leaf-java-fern-easy-aquarium-plant-for-aquascaping": {
+"placement": "Background",
+"care": "Easy"
+},
+"microsorium-windelov-java-fern-tied-to-mini-driftwood-for-aquarium-aquascape": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"microsorum-pteropus-java-fern-aquarium-plant-easy-care-live-freshwater-plant-for-fish-tanks": {
+"placement": "Midground",
+"care": "Easy"
+},
+"mini-bolbitis-live-aquatic-plant-for-easy-midground-aquarium-decor": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"mini-nana-tie-on-mini-wood-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"mini-phoenix-moss-mini-fissidens-packet-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"miniature-anubias-nana-bonsai-live-aquarium-plant-easy-low-light-aquatic": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"moss-hexagonal-pavilion-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"moss-on-wood-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"nymphaea-lotus-red-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"nymphaea-sp-peru-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"nymphoides-species-taiwan-lily-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"ophipogon-kyoto-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"pellia-endiviifolia-per-packet-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"pista-stratiotes-water-lettuce-live-floating-aquarium-plant": {
+"placement": "Floating"
+},
+"pogostemon-erectus-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"pogostemon-helferi-downoi-little-star-aquatic-foreground-plant-for-aquariums": {
+"placement": "Foreground",
+"care": "Easy"
+},
+"premium-eleocharis-acicularis-dwarf-hairgrass-live-aquarium-plant-carpet-tc": {
+"placement": "Carpet / Foreground"
+},
+"premium-eleocharis-acicularis-needle-leaf-grass-tissue-culture-aquatic-plant": {
+"placement": "Foreground",
+"care": "Easy"
+},
+"premium-live-aquarium-moss-on-natural-driftwood-easy-care-aquatic-decor": {
+"placement": "Moss",
+"care": "Easy"
+},
+"premium-live-moss-hexagonal-aquarium-pavilion-decor-for-fish-tanks": {
+"placement": "Moss",
+"care": "Easy"
+},
+"premium-mini-fissiden-mesh-aquatic-moss-for-nano-aquariums-aquascaping": {
+"placement": "Moss",
+"care": "Easy"
+},
+"premium-variegated-anubias-nana-live-aquarium-plant-easy-low-light-aquatic-foliage": {
+"placement": "Midground",
+"care": "Easy"
+},
+"premium-xl-anubias-barteri-live-aquatic-plant-on-natural-driftwood-decor": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"proserpinaca-palustris-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"ranunculus-inundatus-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"rare-bucephalandra-brownie-ghost-2011-aquatic-plant-intense-purple-lilac-color": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Low Light"
+},
+"rare-white-anubias-heterophylla-live-aquarium-plant-easy-care-freshwater-beauty": {
+"placement": "Midground",
+"care": "Easy"
+},
+"riccardia-chamedryfolia-mini-pellia-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"riccia-fluitans-mesh-aquatic-plant-lush-green-aquarium-foreground-decor": {
+"placement": "Carpet / Foreground"
+},
+"rotala-tulunadensis-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"rotala-wayanad-vibrant-red-aquarium-plant-midground-co2-required-live-flora": {
+"placement": "Midground",
+"care": "Easy"
+},
+"salvinia-natans-packet-live-floating-aquarium-plant": {
+"placement": "Floating"
+},
+"samolus-parviflorus-red-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"spectacular-eriocaulon-quinquangulare-aquatic-plant-red-base-co2-high-light": {
+"placement": "Foreground",
+"care": "High Light"
+},
+"stunning-variegated-anubias-nana-live-aquatic-plant-easy-care-aquarium-decor": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"taiwan-narrow-fern-mesh-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"thai-fissidens-live-aquarium-moss-plant": {
+"placement": "Moss"
+},
+"tonina-species-live-aquarium-mid-ground-plant": {
+"placement": "Midground"
+},
+"vibrant-alternanthera-reineckii-denmark-rose-live-aquarium-plant-stunning-red-foliage": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-alternanthera-reineckii-variegated-aquatic-plant-for-stunning-aquascapes": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "CO2 Required"
+},
+"vibrant-anubias-apple-green-aquarium-plant-for-easy-low-light-aquascaping": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-anubias-stardust-live-aquatic-plant-for-freshwater-aquariums-easy-care": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-aquarium-christmas-moss-mesh-easy-live-plant-for-stunning-aquascapes": {
+"placement": "Moss",
+"care": "Easy"
+},
+"vibrant-bolbitis-heteroclita-aquatic-fern-easy-care-freshwater-aquarium-plant": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-bucephalandra-lagoon-aquatic-plant-for-stunning-freshwater-aquariums": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-bucephalandra-pink-brownie-ghost-live-aquatic-plant-for-aquariums": {
+"placement": "Epiphyte",
+"care": "Low Light"
+},
+"vibrant-bucephalandra-pink-melawi-live-aquarium-plant-on-mini-wood-easy-care": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-bucephalandra-red-dragon-fly-aquatic-plant-for-aquarium-aquascaping": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-bucephalandra-red-heart-aquarium-plant-easy-live-aquatic-decor": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-cryptocoryne-retrospralis-live-aquarium-plant-easy-care-midground-freshwater": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-cryptocoryne-spiralis-tiger-live-aquatic-plant-for-midground-aquariums": {
+"placement": "Midground"
+},
+"vibrant-echinodorus-chocolate-marble-aquatic-plant-for-stunning-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-echinodorus-oriental-aquatic-plant-easy-care-midground-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-echinodorus-rose-aquatic-plant-for-easy-midground-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-flame-moss-live-aquarium-plant-on-mesh-for-easy-aquascaping": {
+"placement": "Moss",
+"care": "Easy"
+},
+"vibrant-golden-creeping-jenny-lysimachia-nummularia-aurea-wabi-kusa-aquatic-plant": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"vibrant-green-micranthemum-umbrosum-aquatic-plant-for-lively-aquarium-mid-grounds": {
+"placement": "Foreground",
+"care": "CO2 Required"
+},
+"vibrant-green-rotala-rotundifolia-aquatic-plant-for-freshwater-aquariums-wabikusa": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"vibrant-limnophila-aromatica-aquatic-plant-bushy-red-green-aquarium-filler": {
+"placement": "Background"
+},
+"vibrant-limnophila-sp-vietnam-aquarium-plant-lush-green-ground-cover": {
+"placement": "Foreground"
+},
+"vibrant-live-aquatic-water-lily-plant-for-beautiful-freshwater-aquariums": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-ludwigia-meta-stem-aquatic-plant-for-stunning-aquarium-aquascapes": {
+"placement": "Midground",
+"care": "CO2 Required"
+},
+"vibrant-ludwigia-palustris-green-aquarium-plant-easy-care-midground-non-co2": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-ludwigia-super-red-wabikusa-live-aquatic-plant-for-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-mixed-aquatic-plants-wabikusa-ball-for-easy-aquarium-ecosystem": {
+"placement": "Emersed / Wabi-Kusa",
+"care": "Easy"
+},
+"vibrant-pink-melawi-bucephalandra-live-aquarium-plant-low-maintenance-aquatic-beauty": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"vibrant-red-diamond-sword-plant-easy-care-aquarium-midground-live-plant": {
+"placement": "Background",
+"care": "Easy"
+},
+"vibrant-red-limnophila-aromatica-mini-aquatic-plant-for-stunning-aquascape": {
+"placement": "Midground"
+},
+"vibrant-red-root-floaters-live-aquarium-plant-packet-easy-floating-aquatic-decor": {
+"placement": "Floating",
+"care": "Easy"
+},
+"vibrant-red-samolus-parviflorus-live-aquatic-plant-for-freshwater-aquariums": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-red-spatterdock-nuphar-japonicum-aquatic-plant-for-stunning-aquarium-aquascapes": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-rorippa-aquatic-plant-easy-care-non-co2-midground-aquarium-specimen": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-rotala-hra-aquarium-plant-easy-midground-background-co2-optional": {
+"placement": "Background",
+"care": "No CO2 Required"
+},
+"vibrant-rotala-red-green-mixed-aquatic-plants-easy-care-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-rotala-rotundifolia-green-mini-aquatic-plant-for-lush-aquarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-selaginella-erythropus-aquatic-plant-tied-on-mini-wood-terrarium-decor": {
+"placement": "Midground",
+"care": "Easy"
+},
+"vibrant-us-fissidens-bonsai-aquatic-plant-easy-care-live-aquarium-moss": {
+"placement": "Moss",
+"care": "Easy"
+},
+"vibrant-wavy-green-bucephalandra-aquatic-plant-for-thriving-freshwater-aquariums": {
+"placement": "Epiphyte",
+"care": "Easy"
+},
+"white-monte-carlo-tc-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+},
+"xyris-sp-red-live-aquarium-foreground-plant": {
+"placement": "Foreground"
+}
+},
+"gtin": {}
+}

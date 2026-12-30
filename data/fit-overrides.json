@@ -1,0 +1,896 @@
+{
+ "_note": "Suitable tank size per variant, copied from the product descriptions on Fishlist. l = tank volume in litres, cm = tank length, each [min,max]. flow in L/h. '*' applies to all variants. ln = light length in cm.",
+ "eo-oase-biomaster2-new-faster-flow": {
+  "250": {
+   "l": [
+    0,
+    250
+   ],
+   "flow": 900
+  },
+  "350": {
+   "l": [
+    0,
+    350
+   ],
+   "flow": 1100
+  },
+  "600": {
+   "l": [
+    0,
+    600
+   ],
+   "flow": 1250
+  },
+  "850": {
+   "l": [
+    0,
+    850
+   ],
+   "flow": 1500
+  }
+ },
+ "eo-oase-filtosmart": {
+  "OASE FiltoSmart 60": {
+   "l": [
+    0,
+    60
+   ],
+   "flow": 300
+  },
+  "OASE FiltoSmart 100": {
+   "l": [
+    0,
+    100
+   ],
+   "flow": 600
+  },
+  "OASE FiltoSmart 200": {
+   "l": [
+    0,
+    200
+   ],
+   "flow": 800
+  },
+  "OASE FiltoSmart 300": {
+   "l": [
+    0,
+    300
+   ]
+  }
+ },
+ "eo-shiruba-xb310-canister-filter-960l-h": {
+  "*": {
+   "l": [
+    0,
+    350
+   ],
+   "cm": [
+    0,
+    120
+   ],
+   "flow": 960
+  }
+ },
+ "eo-shiruba-xb305-external-filter-440l-h": {
+  "*": {
+   "cm": [
+    0,
+    90
+   ],
+   "flow": 440
+  }
+ },
+ "eo-shiruba-xb303-external-filter-360l-h": {
+  "*": {
+   "cm": [
+    0,
+    60
+   ],
+   "flow": 360
+  }
+ },
+ "eo-sunsun-yw-02a-03b-canister-filter": {
+  "YW-02A": {
+   "cm": [
+    0,
+    60
+   ]
+  },
+  "YW-03B": {
+   "cm": [
+    0,
+    80
+   ],
+   "flow": 800
+  }
+ },
+ "eo-shiruba-pf60-hang-on-filter-60l-h": {
+  "PF60 - 60l/h": {
+   "l": [
+    0,
+    10
+   ],
+   "flow": 60
+  },
+  "PF120 - 120l/h": {
+   "l": [
+    0,
+    20
+   ],
+   "flow": 120
+  },
+  "PF240 - 240l/h": {
+   "l": [
+    0,
+    40
+   ],
+   "flow": 240
+  },
+  "PF360 - 360l/h": {
+   "l": [
+    0,
+    60
+   ],
+   "flow": 360
+  },
+  "PF800 - 600l/h": {
+   "l": [
+    0,
+    100
+   ],
+   "flow": 600
+  },
+  "PF1000 - 720l/h": {
+   "l": [
+    0,
+    100
+   ],
+   "flow": 720
+  }
+ },
+ "eo-hailea-filter-rp-internal-filter-rp600-1000": {
+  "RP-600": {
+   "l": [
+    60,
+    80
+   ],
+   "flow": 500
+  },
+  "RP-1000": {
+   "l": [
+    60,
+    100
+   ],
+   "flow": 1000
+  }
+ },
+ "eo-hailea-filter-rp-series": {
+  "RP-200": {
+   "l": [
+    50,
+    100
+   ],
+   "flow": 200
+  },
+  "RP-400": {
+   "l": [
+    100,
+    200
+   ],
+   "flow": 400
+  },
+  "RP-500": {
+   "l": [
+    150,
+    300
+   ],
+   "flow": 540
+  }
+ },
+ "eo-hailea-filter-bt-series": {
+  "*": {
+   "l": [
+    0,
+    60
+   ]
+  }
+ },
+ "eo-ebang-hang-on-filter-eb-02-03-04": {
+  "*": {
+   "cm": [
+    25,
+    60
+   ]
+  },
+  "EBANG EB-02": {
+   "cm": [
+    25,
+    60
+   ],
+   "flow": 380
+  },
+  "EBANG EB-03": {
+   "cm": [
+    25,
+    60
+   ],
+   "flow": 480
+  },
+  "EBANG EB-04": {
+   "cm": [
+    25,
+    60
+   ],
+   "flow": 580
+  }
+ },
+ "eo-sunsun-ybk-500-hang-on-aquarium-filter-external-aquarium-filter-with-adjustable-flow-waterfall-output": {
+  "*": {
+   "cm": [
+    35,
+    60
+   ],
+   "flow": 500
+  }
+ },
+ "eo-sunsun-xbl-300-400-500-600-hang-on-external-filter-1": {
+  "XBL-300": {
+   "cm": [
+    0,
+    30
+   ],
+   "flow": 300
+  },
+  "XBL-400": {
+   "cm": [
+    0,
+    40
+   ],
+   "flow": 300
+  },
+  "XBL-500": {
+   "cm": [
+    0,
+    50
+   ],
+   "flow": 500
+  },
+  "XBL-600": {
+   "cm": [
+    0,
+    60
+   ],
+   "flow": 500
+  }
+ },
+ "eo-up-aqua-ca-f-019-slim-filter": {
+  "*": {
+   "cm": [
+    25,
+    40
+   ],
+   "flow": 250
+  }
+ },
+ "eo-up-aqua-d-smf-60-hang-on-filter-super-mini": {
+  "*": {
+   "cm": [
+    0,
+    20
+   ],
+   "flow": 60
+  }
+ },
+ "eo-xinyou-xy-2010-corner-filter-l": {
+  "XY-2008": {
+   "cm": [
+    10,
+    40
+   ]
+  },
+  "XY-2010": {
+   "cm": [
+    40,
+    80
+   ]
+  }
+ },
+ "eo-copy-of-qanvee-bio-sponge-filter-sponge-replacements-qs100a-qs200a": {
+  "*": {
+   "cm": [
+    0,
+    60
+   ]
+  }
+ },
+ "eo-shiruba-ss-250-surface-skimmer": {
+  "*": {
+   "l": [
+    0,
+    180
+   ],
+   "flow": 250
+  }
+ },
+ "eo-oase-cleartronic-uv": {
+  "9W": {
+   "l": [
+    0,
+    400
+   ]
+  },
+  "11W": {
+   "l": [
+    0,
+    600
+   ]
+  }
+ },
+ "eo-hailea-hs-series-chiller": {
+  "HS28A 150L (1/10HP)": {
+   "l": [
+    0,
+    150
+   ]
+  },
+  "HS66A - 300L (1/4HP)": {
+   "l": [
+    0,
+    300
+   ]
+  },
+  "HS90A - 500L (1/2HP)": {
+   "l": [
+    0,
+    500
+   ]
+  }
+ },
+ "eo-hailea-hc-series-chiller": {
+  "HC100A 100L 1/20HP": {
+   "l": [
+    0,
+    100
+   ]
+  },
+  "HC500A 500L 1/2HP": {
+   "l": [
+    0,
+    500
+   ]
+  },
+  "HC1000A 1000L 1HP": {
+   "l": [
+    0,
+    1000
+   ]
+  },
+  "HC2000A 2000L 2HP": {
+   "l": [
+    0,
+    2000
+   ]
+  }
+ },
+ "eo-dyt-mini-chiller-for-up-to-30l-no-installation-needed": {
+  "*": {
+   "l": [
+    0,
+    30
+   ]
+  }
+ },
+ "eo-up-g-051-02-cooling-fan-2-fan": {
+  "2 Fan": {
+   "cm": [
+    60,
+    75
+   ]
+  },
+  "4 Fan": {
+   "cm": [
+    90,
+    120
+   ]
+  }
+ },
+ "eo-shiruba-pro-6000-2-air-outlet-3w-300l-h": {
+  "Pro-2000": {
+   "l": [
+    0,
+    80
+   ]
+  },
+  "Pro-6000": {
+   "l": [
+    0,
+    200
+   ]
+  },
+  "Pro-9000": {
+   "l": [
+    0,
+    400
+   ]
+  }
+ },
+ "eo-shiruba-k8000-2-outlet-air-pump": {
+  "*": {
+   "l": [
+    40,
+    240
+   ]
+  }
+ },
+ "eo-shiruba-jumbo-1-ac-dc-air-pump": {
+  "*": {
+   "l": [
+    0,
+    360
+   ]
+  }
+ },
+ "eo-jebao-crossflow-wavemaker-mini-scp50": {
+  "*": {
+   "l": [
+    0,
+    60
+   ]
+  }
+ },
+ "eo-jebao-dmp-wavemaker-10m-20m-30m-40m-wi-fi-bluetooth-app-control": {
+  "DMP-20M": {
+   "cm": [
+    30,
+    80
+   ],
+   "flow": 9000
+  },
+  "DMP-30M": {
+   "cm": [
+    60,
+    110
+   ],
+   "flow": 15000
+  },
+  "DMP-40M": {
+   "cm": [
+    100,
+    150
+   ],
+   "flow": 20000
+  }
+ },
+ "eo-jebao-dxp-series-dc-pump-dxp1500m-dxp5000m": {
+  "DXP-1500M (1500l/h)": {
+   "l": [
+    100,
+    250
+   ],
+   "cm": [
+    40,
+    80
+   ],
+   "flow": 1500
+  },
+  "DXP-2500M (2500l/h)": {
+   "l": [
+    300,
+    600
+   ],
+   "cm": [
+    60,
+    120
+   ],
+   "flow": 2500
+  },
+  "DXP-3500M (3500l/h)": {
+   "l": [
+    400,
+    700
+   ],
+   "cm": [
+    100,
+    150
+   ],
+   "flow": 3500
+  },
+  "DXP-5000M (5000l/h)": {
+   "l": [
+    500,
+    700
+   ],
+   "cm": [
+    120,
+    150
+   ],
+   "flow": 5000
+  }
+ },
+ "eo-zetlight-zt6300-qmaven-led-96w-planted": {
+  "*": {
+   "cm": [
+    0,
+    70
+   ]
+  }
+ },
+ "eo-zetlight-horizon-ufo-black-96w-marine": {
+  "*": {
+   "cm": [
+    30,
+    90
+   ]
+  }
+ },
+ "eo-zetlight-f8-biotope-led-light-96w-freshwater": {
+  "Biotope LED Light": {
+   "cm": [
+    0,
+    90
+   ]
+  }
+ },
+ "eo-odyssea-quad-90-100-90cm-t5ho-39w-x4": {
+  "*": {
+   "cm": [
+    90,
+    100
+   ]
+  }
+ },
+ "eo-odyssea-dp60-80-60cm-t5ho-24w-x2": {
+  "*": {
+   "cm": [
+    60,
+    80
+   ]
+  }
+ },
+ "eo-odyssea-quad-60-80-60cm-t5ho-24w-x4": {
+  "*": {
+   "cm": [
+    60,
+    80
+   ]
+  }
+ },
+ "eo-odyssea-quad-120-140-120cm-t5ho-54w-x4": {
+  "*": {
+   "cm": [
+    120,
+    135
+   ]
+  }
+ },
+ "eo-odyssea-quad-150-170-150cm-t5ho-80w-x4": {
+  "*": {
+   "cm": [
+    150,
+    170
+   ]
+  }
+ },
+ "eo-odyssea-dp150-170-150cm-t5ho-80w-x2": {
+  "*": {
+   "cm": [
+    150,
+    170
+   ]
+  }
+ },
+ "eo-up-ca-l8-p3-s30-led-light-30-60cm-seawater": {
+  "LED light 30cm": {
+   "cm": [
+    30,
+    36
+   ]
+  },
+  "LED light 36cm": {
+   "cm": [
+    36,
+    45
+   ]
+  },
+  "LED light 45cm": {
+   "cm": [
+    45,
+    45
+   ]
+  },
+  "LED light 60cm": {
+   "cm": [
+    60,
+    60
+   ]
+  }
+ },
+ "eo-up-aqua-ca-l8-p3-f-led-light-30-60cm-freshwater": {
+  "LED light 30cm": {
+   "cm": [
+    30,
+    36
+   ]
+  },
+  "LED light 36cm": {
+   "cm": [
+    36,
+    45
+   ]
+  },
+  "LED light 45cm": {
+   "cm": [
+    45,
+    45
+   ]
+  },
+  "LED light 60cm": {
+   "cm": [
+    60,
+    60
+   ]
+  }
+ },
+ "eo-roxin-x2-200-300-400-500-plus-colourful-clip-lamp": {
+  "ROXIN X2-200": {
+   "cm": [
+    10,
+    20
+   ]
+  },
+  "ROXIN X2-300": {
+   "cm": [
+    20,
+    30
+   ]
+  },
+  "ROXIN X2-400": {
+   "cm": [
+    30,
+    40
+   ]
+  },
+  "ROXIN X2-500": {
+   "cm": [
+    40,
+    50
+   ]
+  }
+ },
+ "eo-ast-gx-led-lamp-colourful": {
+  "GX-A200": {
+   "cm": [
+    20,
+    25
+   ]
+  },
+  "GX-A300": {
+   "cm": [
+    30,
+    35
+   ]
+  },
+  "GX-A400": {
+   "cm": [
+    40,
+    45
+   ]
+  },
+  "GX-A500": {
+   "cm": [
+    50,
+    55
+   ]
+  },
+  "GX-A600": {
+   "cm": [
+    60,
+    65
+   ]
+  }
+ },
+ "eo-weekaqua-mag-max-led-plant-light": {
+  "*": {
+   "cm": [
+    0,
+    30
+   ]
+  }
+ },
+ "pf-lux-c-plus-clip-on-aquarium-lamp": {
+  "*": {
+   "cm": [
+    0,
+    30
+   ]
+  }
+ },
+ "eo-week-aqua-mini-9-pro-nano-light-dj-cx-magnetic-base": {
+  "Mini-9 Pro nano": {
+   "cm": [
+    0,
+    30
+   ]
+  }
+ },
+ "eo-odyssea-slim-x300-18w": {
+  "X300": {
+   "ln": [
+    30,
+    40
+   ]
+  },
+  "X350": {
+   "ln": [
+    35,
+    45
+   ]
+  },
+  "X450": {
+   "ln": [
+    45,
+    55
+   ]
+  },
+  "X600": {
+   "ln": [
+    60,
+    70
+   ]
+  },
+  "X900": {
+   "ln": [
+    90,
+    100
+   ]
+  },
+  "X1200": {
+   "ln": [
+    120,
+    130
+   ]
+  }
+ },
+ "eo-roxin-gx-s600-s800-led-lamp-colourful-60-90cm": {
+  "ROXIN GX-S600": {
+   "cm": [
+    60,
+    60
+   ]
+  }
+ },
+ "eo-frok-submersible-led-fk60-white-2ft": {
+  "FK60 White - 2ft": {
+   "ln": [
+    59,
+    59
+   ]
+  },
+  "FK180 White - 6ft": {
+   "ln": [
+    174,
+    174
+   ]
+  }
+ },
+ "nala-rgb-planted-light": {
+  "E300 – Single Mode": {
+   "ln": [
+    30,
+    30
+   ]
+  },
+  "E450 – Single Mode": {
+   "ln": [
+    45,
+    45
+   ]
+  },
+  "E600 – Single Mode": {
+   "ln": [
+    60,
+    60
+   ]
+  },
+  "E300 – Controller": {
+   "ln": [
+    30,
+    30
+   ]
+  },
+  "E450 – Controller": {
+   "ln": [
+    45,
+    45
+   ]
+  },
+  "E600 – Controller": {
+   "ln": [
+    60,
+    60
+   ]
+  },
+  "E300 –  Controller": {
+   "ln": [
+    30,
+    30
+   ]
+  }
+ },
+ "eo-biostyle-75-115-180": {
+  "BioStyle 75": {
+   "l": [
+    0,
+    70
+   ],
+   "flow": 350
+  },
+  "BioStyle 115": {
+   "l": [
+    0,
+    115
+   ],
+   "flow": 550
+  },
+  "BioStyle 180": {
+   "l": [
+    0,
+    180
+   ],
+   "flow": 900
+  }
+ },
+ "eo-oase-ecoflow-60-100-150-200": {
+  "60 (350l/h) 2": {
+   "l": [
+    0,
+    60
+   ],
+   "flow": 350
+  },
+  "100 (450l/h) 3": {
+   "l": [
+    0,
+    100
+   ],
+   "flow": 450
+  },
+  "150 (550l/h) 4": {
+   "l": [
+    0,
+    150
+   ],
+   "flow": 550
+  },
+  "200 (650l/h) 5": {
+   "l": [
+    0,
+    200
+   ],
+   "flow": 650
+  }
+ },
+ "eo-oase-bioplus-internal-filter": {
+  "50": {
+   "l": [
+    0,
+    50
+   ],
+   "flow": 350
+  },
+  "100": {
+   "l": [
+    0,
+    100
+   ],
+   "flow": 500
+  },
+  "200": {
+   "l": [
+    0,
+    200
+   ]
+  }
+ }
+}

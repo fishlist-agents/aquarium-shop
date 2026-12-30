@@ -1,0 +1,92 @@
+{
+ "_note": "Editorial rules for scripts/refresh-data.mjs. Handles are the original Fishlist handles and never leave the server.",
+ "excludedBrands": "\\b(API|APT|2 ?hr aquarist|ADA|Seachem|Aqua Design Amano)\\b",
+ "supplierNames": "east ocean|capricorn",
+ "livePlantsOutsideCollection": [
+  "trapa-natans-live-floating-aquarium-plant-1",
+  "premium-eleocharis-acicularis-dwarf-hairgrass-live-aquarium-plant-carpet-tc",
+  "live-christmas-moss-aquarium-plant-on-plate-easy-aquascaping",
+  "fast-growing-ceratopteris-siliquosa-live-aquarium-fern"
+ ],
+ "notPlants": [
+  "cap-aqua-world-cyanoacrylate-glue"
+ ],
+ "untypedAllowed": "^(jbl|dr-bassleer|biozym|prodac|tartafood|premium-freeze-dried|premium-microwave|premium-shiruba|madfu|saltyshrimp|shiruba|nature-grains|sunsun|acrylic-tank|algae-scraper|porpoise)",
+ "merge": [
+  {
+   "slug": "sunsun-lea-380-480a-desktop-aquarium",
+   "title": "SUNSUN LEA-380A / 480A desktop aquarium with filter and light",
+   "members": {
+    "Black": "eo-sunsun-lea-380-480a-black-ultra-clear-desktop-aquarium-tank-with-built-in-filter-led-light",
+    "White": "eo-sunsun-lea-380-480a-white-ultra-clear-desktop-aquarium-tank-with-built-in-filter-led-light"
+   }
+  },
+  {
+   "slug": "zhen-de-sc3-deco-crystal-pack-s",
+   "title": "Zhen De SC3 deco crystal pack S",
+   "members": {
+    "Green": "eo-zzsc3g",
+    "White": "eo-zzsc3w",
+    "Pink": "eo-zzsc3p"
+   }
+  },
+  {
+   "slug": "aquaforest-plug-rocks-24pcs",
+   "title": "Aquaforest Plug Rocks (24 pcs)",
+   "members": {
+    "Black": "eo-aquaforest-plug-rocks-black-24pcs",
+    "Purple": "eo-aquaforest-plug-rocks-purple-24pcs"
+   }
+  },
+  {
+   "slug": "jun-platinum-soil-powder",
+   "title": "JUN Platinum Soil, powder (1/3/8 L)",
+   "members": {
+    "Black": "eo-jun-platinium-soil-black-powder",
+    "Brown": "eo-jun-platinium-soil-brown-powder"
+   }
+  },
+  {
+   "slug": "jun-platinum-soil-super-powder",
+   "title": "JUN Platinum Soil, super powder (1/3/8 L)",
+   "members": {
+    "Black": "eo-jun-platinium-soil-black-super-powder",
+    "Brown": "eo-jun-platinium-soil-brown-super-powder"
+   }
+  },
+  {
+   "slug": "jun-master-soil-powder",
+   "title": "JUN Master Soil, powder (3 L / 8 L)",
+   "members": {
+    "Black": "eo-jun-master-soil-black-powder",
+    "Brown": "eo-jun-master-soil-brown-powder-3l-8l"
+   }
+  },
+  {
+   "slug": "jbl-sansibar-sand-5kg",
+   "title": "JBL Sansibar sand 5 kg (pH neutral)",
+   "members": {
+    "Grey": "eo-jbl-sansibar-grey-5kg",
+    "White": "eo-jbl-sansibar-white-5kg",
+    "Orange": "eo-jbl-sansibar-orange-5kg",
+    "Red": "eo-jbl-sansibar-red-5kg"
+   }
+  },
+  {
+   "slug": "frok-submersible-led-fk",
+   "title": "FROK FK submersible LED (40–180 cm)",
+   "members": {
+    "White": "eo-frok-submersible-led-fk60-white-2ft",
+    "Blue": "eo-frok-submersible-led-fk40-blue-1-5ft"
+   }
+  }
+ ],
+ "promo": {
+  "_note": "Automatic discount in Shopify, read 2026-12-30. Remove or change when Fishlist changes it.",
+  "title": "New Year, New Tank: 5% off hardware over S$500",
+  "collection": "new-year-new-tank",
+  "pct": 5,
+  "min": 500,
+  "ends": "2027-01-14T15:59:59Z"
+ }
+}
